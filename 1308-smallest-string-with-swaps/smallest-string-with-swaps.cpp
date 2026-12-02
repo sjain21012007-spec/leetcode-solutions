@@ -10,7 +10,6 @@ public:
             ad[pairs[i][1]].push_back(pairs[i][0]);
 
          }
-         vector<vector<int>> connected(n);
          vector<bool> visited(n,false);
          for(int i =0;i<n;i++)
          {
@@ -34,25 +33,18 @@ public:
                       }
                    }
                 }
-                 sort(component.begin(), component.end());
-                 connected[i] = component;
-            }  
-         }
-         for(int i=0;i<n;i++)
-         {
-            if(connected[i].size()!=0)
-            {
+                sort(component.begin(), component.end());
                 string l ="";
-                for(int j=0;j<connected[i].size();j++)
+                for(int j=0;j<component.size();j++)
                 {
-                    l+=s[connected[i][j]];
+                    l+=s[component[j]];
                 }
                 sort(l.begin(),l.end());
                 for(int j=0;j<l.length();j++)
                 {
-                    s[connected[i][j]] = l[j];
+                    s[component[j]] = l[j];
                 }
-            }
+            }  
          }
          return s;
     }
