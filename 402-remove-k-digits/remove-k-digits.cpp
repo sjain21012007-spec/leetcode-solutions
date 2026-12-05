@@ -6,7 +6,7 @@ public:
         stack<int> st;
         for(int i=0;i<n;i++)
         {
-            while(!st.empty() && nums[st.top()]-'0'>nums[i]-'0')
+            while(!st.empty() && nums[st.top()]>nums[i])
             {
                 nse[st.top()] =i;
                 st.pop();
