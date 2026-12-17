@@ -14,7 +14,6 @@ public:
                 end = intervals[i][1];
             }
             else{
-                begin = min(begin,intervals[i][0]);
                 end = max(end,intervals[i][1]);
             }
         }
