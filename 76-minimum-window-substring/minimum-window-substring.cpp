@@ -1,8 +1,8 @@
 class Solution {
 public:
     string minWindow(string s, string t) {
-        unordered_map<char,int> tm;
-        unordered_map<char,int> sm;
+        vector<int>tm(128,0);
+        vector<int>sm(128,0);
         int n = t.length();
         for(int i=0;i<n;i++)
         {
