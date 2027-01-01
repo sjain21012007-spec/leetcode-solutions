@@ -15,7 +15,7 @@ public:
         for(int i=0;i<s.length();i++)
         {
             sm[s[i]]++;
-            if(tm[s[i]]!=0 && tm[s[i]]>=sm[s[i]])
+            if(tm[s[i]]>=sm[s[i]])
             {
                 cnt--;
             }
